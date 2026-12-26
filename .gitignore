@@ -1,0 +1,7 @@
+# Real logs contain personal data, so only the sample is kept in Git
+*.log
+!sample.log
+output/
+
+__pycache__/
+.venv/
